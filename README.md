@@ -1,70 +1,56 @@
-# Getting Started with Create React App
+# React User Management App
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+This is a simple React web application to **view, add, edit, and delete users** from a mock backend API. The app also supports **search, sort, filter, and pagination**. It uses [JSONPlaceholder](https://jsonplaceholder.typicode.com/users) as the mock backend API.
 
-## Available Scripts
+---
 
-In the project directory, you can run:
+## Features
 
-### `npm start`
+- Display a list of users with ID, First Name, Last Name, Email, and Department.
+- Add a new user via a form.
+- Edit an existing user.
+- Delete users with confirmation.
+- Search users across all fields.
+- Sort users by ID, First Name, Last Name, Email, or Department.
+- Filter users by First Name, Last Name, Email, and Department.
+- Pagination with options: 10, 25, 50, 100 rows per page.
+- Responsive UI for desktop and mobile.
+- Error handling for API failures.
+- Client-side validation for forms.
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+---
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+## Tech Stack
 
-### `npm test`
+- React.js
+- Axios (for API calls)
+- CSS (for styling)
+- JSONPlaceholder API
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+---
 
-### `npm run build`
+## Setup & Run Instructions
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+1. **Clone the repository**
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+```bash
+https://github.com/Anjali31garg/crud-project-2025
+cd user-crud-app
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
 
-### `npm run eject`
+Challenges
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+Responsive table layout: Ensuring the table looks good on mobile devices.
+Combining search, filter, sort, and pagination: Made sure all operations worked together correctly.
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+Improvements for Future
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+Connect to a real backend (Node.js + MongoDB) for persistent data.
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+Implement infinite scrolling instead of pagination.
 
-## Learn More
+Enhance UI with Tailwind CSS or Material-UI.
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+Add unit and integration tests for components.
 
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+Implement role-based access control for user actions.
